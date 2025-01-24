@@ -1,0 +1,1 @@
+Welcome to the Brilliance wiki! To read more about this mod, navigate to the sidebar, "Brilliance" section.
